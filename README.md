@@ -36,8 +36,7 @@ Smart-City-Infrastructure-System/
 │   └── matrix.cpp
 ├── docs/
 │   └── Technical_Manual.pdf
-│   ├── System_Architecture.pdf
-│   └── Test_Report.pdf
+│   └── System_Architecture.pdf
 └── screenshots/
 
 How to Compile & Run:
