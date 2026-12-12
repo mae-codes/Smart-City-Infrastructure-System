@@ -35,7 +35,9 @@ Smart-City-Infrastructure-System/
 │   ├── sorting.cpp
 │   └── matrix.cpp
 ├── docs/
-│   └── Technical_Manual.md
+│   └── Technical_Manual.pdf
+│   ├── System_Architecture.pdf
+│   └── Test_Report.pdf
 └── screenshots/
 
 How to Compile & Run:
